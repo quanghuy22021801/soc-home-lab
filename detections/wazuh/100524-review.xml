@@ -1,0 +1,8 @@
+<!-- Transcribed from P02: socv3_case05_httpd.xml. Historical candidate; live match not observed. Not a Manager export. -->
+<group name="case05_httpd,http_telemetry,">
+  <rule id="100524" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="log" type="pcre2">(?i)\b(GET|HEAD|POST)\s+/\S+\s+HTTP/1\.[01]</field>
+    <description>CASE05: Apache HTTP request telemetry</description>
+  </rule>
+</group>

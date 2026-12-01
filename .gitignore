@@ -1,0 +1,21 @@
+# Never publish lab credentials or raw private archives
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.pcap
+*.pcapng
+*.evtx
+*.zip
+*.docx
+__pycache__/
+*.pyc
+.venv/
+private/
+PRIVATE_EVIDENCE_ARCHIVE/
