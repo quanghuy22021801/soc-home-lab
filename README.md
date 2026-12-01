@@ -32,9 +32,10 @@ Built an enterprise-style VMware lab to collect security telemetry, develop and 
 
 [Architecture](architecture/README.md) · [Monitoring](monitoring/README.md) · [Network controls](network-security/README.md) · [AI-SOC automation](automation/README.md)
 
+
 ## Network redesign (V4)
 
-The investigations above were captured on the original SOC network (V1–V3). A later checkpoint redesigns the lab into six pfSense-routed zones; see [SOC Lab Network Segmentation](https://github.com/quanghuy22021801/soc-lab-network-segmentation). Case results were not re-run on the new network.
+The investigations above were captured on the original SOC network (V1–V3). A later checkpoint redesigns the lab into six pfSense-routed zones; see [SOC V4 Enterprise Network](https://github.com/quanghuy22021801/soc-v4-enterprise-network). Case results were not re-run on the new network.
 
 ## Evidence & documentation
 
